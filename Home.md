@@ -1,4 +1,4 @@
-                                              EXPLORING 67 YEARS OF LEGO
+                                             EXPLORING 67 YEARS OF LEGO
 · Analyzed colours and sets datasets of Rebrickable Lego Database.
 · Plotted and Observed patterns and trends in various Lego sets since the inception of the company.
 · Performed the analysis using Pandas Data Frames and Matplotlib library tools.
