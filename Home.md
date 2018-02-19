@@ -1,7 +1,9 @@
-                                             EXPLORING 67 YEARS OF LEGO
-· Analyzed colours and sets datasets of Rebrickable Lego Database.
-· Plotted and Observed patterns and trends in various Lego sets since the inception of the company.
-· Performed the analysis using Pandas Data Frames and Matplotlib library tools.
+                                             EXPLORING Evolution of Linux
+
+· Analyzed the development of Linux OS by exploring its Git repository history.
+· Read, Cleaned and Visualized a real world Git repository dataset of the Linux kernel, with almost
+ 700k commits and thousands of contributors.
+· Used Pandas Import and Group by features and dealt with Time series data
 
 This problem statement was taken from Datacamp.com.
 
