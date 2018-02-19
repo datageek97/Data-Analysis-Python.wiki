@@ -16,21 +16,13 @@ Detailed Task Wise Summary with code: https://github.com/datageek97/Data-Analysi
 JupyterNotebook file: https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/notebook.ipynb
 
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page1.jpg)
-
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page2.jpg)
-
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page3.jpg)
-
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page4.jpg)
-
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page5.jpg)
-
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page6.jpg)
-
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page7.jpg)
-
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page8.jpg)
-
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page9.jpg)
-
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page10.jpg)
+![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page11.jpg)
