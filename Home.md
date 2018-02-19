@@ -25,4 +25,4 @@ JupyterNotebook file: https://github.com/datageek97/Data-Analysis-Python/blob/ma
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page8.jpg)
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page9.jpg)
 ![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page10.jpg)
-![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page11.jpg)
+![](https://github.com/datageek97/Data-Analysis-Python/blob/master/Evolution%20of%20linux/evolution%20of%20linuxjpg_Page11.JPG)
